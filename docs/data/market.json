@@ -4,13 +4,9 @@
     "DFII10": {
       "name": "米10年実質金利",
       "unit": "%",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-06",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-07",
       "sourcePage": "https://fred.stlouisfed.org/series/DFII10",
       "points": [
-        {
-          "date": "2025-10-06",
-          "value": 1.84
-        },
         {
           "date": "2025-10-07",
           "value": 1.79
@@ -1146,17 +1142,21 @@
         {
           "date": "2026-11-25",
           "value": 2.73
+        },
+        {
+          "date": "2026-11-27",
+          "value": 2.79
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-11-30T03:35:58.175473+00:00",
-      "lastAttempt": "2026-11-30T03:35:58.175473+00:00",
+      "fetchedAt": "2026-12-01T11:00:37.473740+00:00",
+      "lastAttempt": "2026-12-01T11:00:37.473740+00:00",
       "status": "ok"
     },
     "DEXJPUS": {
       "name": "ドル円（FRB日次）",
       "unit": "JPY / USD",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-06",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-07",
       "sourcePage": "https://fred.stlouisfed.org/series/DEXJPUS",
       "points": [
         {
@@ -57190,17 +57190,21 @@
         {
           "date": "2026-11-20",
           "value": 158.76
+        },
+        {
+          "date": "2026-11-23",
+          "value": 159.28
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-11-30T03:35:58.176636+00:00",
-      "lastAttempt": "2026-11-30T03:35:58.176636+00:00",
+      "fetchedAt": "2026-12-01T11:00:37.474573+00:00",
+      "lastAttempt": "2026-12-01T11:00:37.474573+00:00",
       "status": "ok"
     },
     "DTWEXBGS": {
       "name": "FRB広範ドル指数",
       "unit": "2006年1月=100",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-06",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-07",
       "sourcePage": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "points": [
         {
@@ -78146,11 +78150,27 @@
         {
           "date": "2026-11-20",
           "value": 123.5978
+        },
+        {
+          "date": "2026-11-23",
+          "value": 124.0404
+        },
+        {
+          "date": "2026-11-24",
+          "value": 123.9998
+        },
+        {
+          "date": "2026-11-25",
+          "value": 124.1034
+        },
+        {
+          "date": "2026-11-27",
+          "value": 123.9881
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-11-30T03:35:58.251245+00:00",
-      "lastAttempt": "2026-11-30T03:35:58.251245+00:00",
+      "fetchedAt": "2026-12-01T11:00:37.555596+00:00",
+      "lastAttempt": "2026-12-01T11:00:37.555596+00:00",
       "status": "ok"
     },
     "china": {
@@ -78230,8 +78250,8 @@
         }
       ],
       "note": "SAFEの月末数量（万トロイオンス）をトン換算。日付は対象月を示します。保有変化であり取引約定ではありません。",
-      "fetchedAt": "2026-11-30T03:35:58.797983+00:00",
-      "lastAttempt": "2026-11-30T03:35:58.797983+00:00",
+      "fetchedAt": "2026-12-01T11:00:37.957449+00:00",
+      "lastAttempt": "2026-12-01T11:00:37.957449+00:00",
       "status": "ok"
     },
     "futures": {
@@ -78240,10 +78260,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=6mo&interval=1d",
       "sourcePage": "https://finance.yahoo.com/quote/GC=F/history/",
       "points": [
-        {
-          "date": "2026-05-29",
-          "value": 4593.0
-        },
         {
           "date": "2026-06-01",
           "value": 4506.2998046875
@@ -78747,11 +78763,15 @@
         {
           "date": "2026-11-27",
           "value": 3639.60009765625
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3665.800048828125
         }
       ],
       "note": "期近連続の日足終値。限月切替の影響があります。当日足は除外。現物価格とは別系列。",
-      "fetchedAt": "2026-11-30T03:35:58.173596+00:00",
-      "lastAttempt": "2026-11-30T03:35:58.173596+00:00",
+      "fetchedAt": "2026-12-01T11:00:37.472203+00:00",
+      "lastAttempt": "2026-12-01T11:00:37.472203+00:00",
       "status": "ok"
     },
     "gld": {
@@ -78760,10 +78780,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gld/",
       "points": [
-        {
-          "date": "2026-10-09",
-          "value": 1053.13
-        },
         {
           "date": "2026-10-12",
           "value": 1055.41
@@ -78899,11 +78915,15 @@
         {
           "date": "2026-11-27",
           "value": 1027.88
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1032.44
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-11-30T03:35:58.174539+00:00",
-      "lastAttempt": "2026-11-30T03:35:58.174539+00:00",
+      "fetchedAt": "2026-12-01T11:00:37.473098+00:00",
+      "lastAttempt": "2026-12-01T11:00:37.473098+00:00",
       "status": "ok"
     },
     "gldm": {
@@ -78912,10 +78932,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gldm",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gldm/",
       "points": [
-        {
-          "date": "2026-10-09",
-          "value": 230.94
-        },
         {
           "date": "2026-10-12",
           "value": 230.94
@@ -79051,13 +79067,17 @@
         {
           "date": "2026-11-27",
           "value": 238.22
+        },
+        {
+          "date": "2026-11-30",
+          "value": 238.16
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-11-30T03:35:58.175014+00:00",
-      "lastAttempt": "2026-11-30T03:35:58.175014+00:00",
+      "fetchedAt": "2026-12-01T11:00:37.473483+00:00",
+      "lastAttempt": "2026-12-01T11:00:37.473483+00:00",
       "status": "ok"
     }
   },
-  "builtAt": "2026-11-30T03:36:01.991160+00:00"
+  "builtAt": "2026-12-01T11:00:43.971835+00:00"
 }
