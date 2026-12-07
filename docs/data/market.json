@@ -4,7 +4,7 @@
     "DFII10": {
       "name": "米10年実質金利",
       "unit": "%",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-12",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-13",
       "sourcePage": "https://fred.stlouisfed.org/series/DFII10",
       "points": [
         {
@@ -1149,14 +1149,14 @@
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-12-06T03:21:29.605816+00:00",
-      "lastAttempt": "2026-12-06T03:21:29.605816+00:00",
+      "fetchedAt": "2026-12-07T03:40:15.982051+00:00",
+      "lastAttempt": "2026-12-07T03:40:15.982051+00:00",
       "status": "ok"
     },
     "DEXJPUS": {
       "name": "ドル円（FRB日次）",
       "unit": "JPY / USD",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-12",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-13",
       "sourcePage": "https://fred.stlouisfed.org/series/DEXJPUS",
       "points": [
         {
@@ -57197,14 +57197,14 @@
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-12-06T03:21:29.606918+00:00",
-      "lastAttempt": "2026-12-06T03:21:29.606918+00:00",
+      "fetchedAt": "2026-12-07T03:40:15.982371+00:00",
+      "lastAttempt": "2026-12-07T03:40:15.982371+00:00",
       "status": "ok"
     },
     "DTWEXBGS": {
       "name": "FRB広範ドル指数",
       "unit": "2006年1月=100",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-12",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-13",
       "sourcePage": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "points": [
         {
@@ -78169,8 +78169,8 @@
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-12-06T03:21:29.675500+00:00",
-      "lastAttempt": "2026-12-06T03:21:29.675500+00:00",
+      "fetchedAt": "2026-12-07T03:40:16.151749+00:00",
+      "lastAttempt": "2026-12-07T03:40:16.151749+00:00",
       "status": "ok"
     },
     "china": {
@@ -78250,8 +78250,8 @@
         }
       ],
       "note": "SAFEの月末数量（万トロイオンス）をトン換算。日付は対象月を示します。保有変化であり取引約定ではありません。",
-      "fetchedAt": "2026-12-06T03:21:30.231703+00:00",
-      "lastAttempt": "2026-12-06T03:21:30.231703+00:00",
+      "fetchedAt": "2026-12-07T03:40:16.420339+00:00",
+      "lastAttempt": "2026-12-07T03:40:16.420339+00:00",
       "status": "ok"
     },
     "futures": {
@@ -78260,10 +78260,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=6mo&interval=1d",
       "sourcePage": "https://finance.yahoo.com/quote/GC=F/history/",
       "points": [
-        {
-          "date": "2026-06-05",
-          "value": 4365.2998046875
-        },
         {
           "date": "2026-06-08",
           "value": 4363.39990234375
@@ -78770,8 +78766,8 @@
         }
       ],
       "note": "期近連続の日足終値。限月切替の影響があります。当日足は除外。現物価格とは別系列。",
-      "fetchedAt": "2026-12-06T03:21:29.603294+00:00",
-      "lastAttempt": "2026-12-06T03:21:29.603294+00:00",
+      "fetchedAt": "2026-12-07T03:40:15.980943+00:00",
+      "lastAttempt": "2026-12-07T03:40:15.980943+00:00",
       "status": "ok"
     },
     "gld": {
@@ -78780,10 +78776,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gld/",
       "points": [
-        {
-          "date": "2026-10-15",
-          "value": 1053.91
-        },
         {
           "date": "2026-10-16",
           "value": 1059.04
@@ -78919,11 +78911,15 @@
         {
           "date": "2026-12-03",
           "value": 1032.72
+        },
+        {
+          "date": "2026-12-04",
+          "value": 1034.43
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-06T03:21:29.604146+00:00",
-      "lastAttempt": "2026-12-06T03:21:29.604146+00:00",
+      "fetchedAt": "2026-12-07T03:40:15.981456+00:00",
+      "lastAttempt": "2026-12-07T03:40:15.981456+00:00",
       "status": "ok"
     },
     "gldm": {
@@ -78932,10 +78928,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gldm",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gldm/",
       "points": [
-        {
-          "date": "2026-10-15",
-          "value": 231.47
-        },
         {
           "date": "2026-10-16",
           "value": 232.7
@@ -79071,13 +79063,17 @@
         {
           "date": "2026-12-03",
           "value": 239.69
+        },
+        {
+          "date": "2026-12-04",
+          "value": 239.69
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-06T03:21:29.604884+00:00",
-      "lastAttempt": "2026-12-06T03:21:29.604884+00:00",
+      "fetchedAt": "2026-12-07T03:40:15.981783+00:00",
+      "lastAttempt": "2026-12-07T03:40:15.981783+00:00",
       "status": "ok"
     }
   },
-  "builtAt": "2026-12-06T03:21:33.639861+00:00"
+  "builtAt": "2026-12-07T03:40:19.904412+00:00"
 }
