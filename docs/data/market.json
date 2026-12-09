@@ -4,13 +4,9 @@
     "DFII10": {
       "name": "米10年実質金利",
       "unit": "%",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-14",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-15",
       "sourcePage": "https://fred.stlouisfed.org/series/DFII10",
       "points": [
-        {
-          "date": "2025-10-14",
-          "value": 1.73
-        },
         {
           "date": "2025-10-15",
           "value": 1.76
@@ -1150,17 +1146,21 @@
         {
           "date": "2026-12-04",
           "value": 2.9
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2.89
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-12-08T07:47:06.619050+00:00",
-      "lastAttempt": "2026-12-08T07:47:06.619050+00:00",
+      "fetchedAt": "2026-12-09T06:53:58.588495+00:00",
+      "lastAttempt": "2026-12-09T06:53:58.588495+00:00",
       "status": "ok"
     },
     "DEXJPUS": {
       "name": "ドル円（FRB日次）",
       "unit": "JPY / USD",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-14",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-15",
       "sourcePage": "https://fred.stlouisfed.org/series/DEXJPUS",
       "points": [
         {
@@ -57198,17 +57198,49 @@
         {
           "date": "2026-11-23",
           "value": 159.28
+        },
+        {
+          "date": "2026-11-24",
+          "value": 159.15
+        },
+        {
+          "date": "2026-11-25",
+          "value": 158.71
+        },
+        {
+          "date": "2026-11-27",
+          "value": 159.52
+        },
+        {
+          "date": "2026-11-30",
+          "value": 159.74
+        },
+        {
+          "date": "2026-12-01",
+          "value": 160.46
+        },
+        {
+          "date": "2026-12-02",
+          "value": 160.95
+        },
+        {
+          "date": "2026-12-03",
+          "value": 160.87
+        },
+        {
+          "date": "2026-12-04",
+          "value": 160.55
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-12-08T07:47:06.619885+00:00",
-      "lastAttempt": "2026-12-08T07:47:06.619885+00:00",
+      "fetchedAt": "2026-12-09T06:53:58.589197+00:00",
+      "lastAttempt": "2026-12-09T06:53:58.589197+00:00",
       "status": "ok"
     },
     "DTWEXBGS": {
       "name": "FRB広範ドル指数",
       "unit": "2006年1月=100",
-      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-14",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10,DEXJPUS,DTWEXBGS&cosd=2025-10-15",
       "sourcePage": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "points": [
         {
@@ -78193,8 +78225,8 @@
         }
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
-      "fetchedAt": "2026-12-08T07:47:06.692512+00:00",
-      "lastAttempt": "2026-12-08T07:47:06.692512+00:00",
+      "fetchedAt": "2026-12-09T06:53:58.756387+00:00",
+      "lastAttempt": "2026-12-09T06:53:58.756387+00:00",
       "status": "ok"
     },
     "china": {
@@ -78274,8 +78306,8 @@
         }
       ],
       "note": "SAFEの月末数量（万トロイオンス）をトン換算。日付は対象月を示します。保有変化であり取引約定ではありません。",
-      "fetchedAt": "2026-12-08T07:47:07.231172+00:00",
-      "lastAttempt": "2026-12-08T07:47:07.231172+00:00",
+      "fetchedAt": "2026-12-09T06:53:59.173249+00:00",
+      "lastAttempt": "2026-12-09T06:53:59.173249+00:00",
       "status": "ok"
     },
     "futures": {
@@ -78284,10 +78316,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=6mo&interval=1d",
       "sourcePage": "https://finance.yahoo.com/quote/GC=F/history/",
       "points": [
-        {
-          "date": "2026-06-08",
-          "value": 4363.39990234375
-        },
         {
           "date": "2026-06-09",
           "value": 4286.39990234375
@@ -78791,11 +78819,15 @@
         {
           "date": "2026-12-07",
           "value": 3784.800048828125
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3797.10009765625
         }
       ],
       "note": "期近連続の日足終値。限月切替の影響があります。当日足は除外。現物価格とは別系列。",
-      "fetchedAt": "2026-12-08T07:47:06.616880+00:00",
-      "lastAttempt": "2026-12-08T07:47:06.616880+00:00",
+      "fetchedAt": "2026-12-09T06:53:58.586458+00:00",
+      "lastAttempt": "2026-12-09T06:53:58.586458+00:00",
       "status": "ok"
     },
     "gld": {
@@ -78804,10 +78836,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gld/",
       "points": [
-        {
-          "date": "2026-10-19",
-          "value": 1058.47
-        },
         {
           "date": "2026-10-20",
           "value": 1060.18
@@ -78943,11 +78971,15 @@
         {
           "date": "2026-12-07",
           "value": 1034.43
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1033.01
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-08T07:47:06.617843+00:00",
-      "lastAttempt": "2026-12-08T07:47:06.617843+00:00",
+      "fetchedAt": "2026-12-09T06:53:58.587314+00:00",
+      "lastAttempt": "2026-12-09T06:53:58.587314+00:00",
       "status": "ok"
     },
     "gldm": {
@@ -78956,10 +78988,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gldm",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gldm/",
       "points": [
-        {
-          "date": "2026-10-19",
-          "value": 233.93
-        },
         {
           "date": "2026-10-20",
           "value": 233.93
@@ -79095,13 +79123,17 @@
         {
           "date": "2026-12-07",
           "value": 240.12
+        },
+        {
+          "date": "2026-12-08",
+          "value": 240.12
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-08T07:47:06.618427+00:00",
-      "lastAttempt": "2026-12-08T07:47:06.618427+00:00",
+      "fetchedAt": "2026-12-09T06:53:58.587864+00:00",
+      "lastAttempt": "2026-12-09T06:53:58.587864+00:00",
       "status": "ok"
     }
   },
-  "builtAt": "2026-12-08T07:47:10.299314+00:00"
+  "builtAt": "2026-12-09T06:54:03.309116+00:00"
 }
