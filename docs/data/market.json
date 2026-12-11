@@ -1154,8 +1154,9 @@
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
       "fetchedAt": "2026-12-10T10:34:05.966308+00:00",
-      "lastAttempt": "2026-12-10T10:34:05.966308+00:00",
-      "status": "ok"
+      "lastAttempt": "2026-12-11T11:38:48.108781+00:00",
+      "status": "update-failed",
+      "error": "TimeoutError"
     },
     "DEXJPUS": {
       "name": "ドル円（FRB日次）",
@@ -57234,8 +57235,9 @@
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
       "fetchedAt": "2026-12-10T10:34:05.966644+00:00",
-      "lastAttempt": "2026-12-10T10:34:05.966644+00:00",
-      "status": "ok"
+      "lastAttempt": "2026-12-11T11:38:48.109484+00:00",
+      "status": "update-failed",
+      "error": "TimeoutError"
     },
     "DTWEXBGS": {
       "name": "FRB広範ドル指数",
@@ -78226,8 +78228,9 @@
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
       "fetchedAt": "2026-12-10T10:34:06.247676+00:00",
-      "lastAttempt": "2026-12-10T10:34:06.247676+00:00",
-      "status": "ok"
+      "lastAttempt": "2026-12-11T11:38:48.173605+00:00",
+      "status": "update-failed",
+      "error": "TimeoutError"
     },
     "china": {
       "name": "中国人民銀行・金準備",
@@ -78306,8 +78309,8 @@
         }
       ],
       "note": "SAFEの月末数量（万トロイオンス）をトン換算。日付は対象月を示します。保有変化であり取引約定ではありません。",
-      "fetchedAt": "2026-12-10T10:34:06.510761+00:00",
-      "lastAttempt": "2026-12-10T10:34:06.510761+00:00",
+      "fetchedAt": "2026-12-11T11:38:48.526476+00:00",
+      "lastAttempt": "2026-12-11T11:38:48.526476+00:00",
       "status": "ok"
     },
     "futures": {
@@ -78316,10 +78319,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=6mo&interval=1d",
       "sourcePage": "https://finance.yahoo.com/quote/GC=F/history/",
       "points": [
-        {
-          "date": "2026-06-10",
-          "value": 4133.2998046875
-        },
         {
           "date": "2026-06-11",
           "value": 4114.0
@@ -78823,11 +78822,15 @@
         {
           "date": "2026-12-09",
           "value": 3801.800048828125
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3745.800048828125
         }
       ],
       "note": "期近連続の日足終値。限月切替の影響があります。当日足は除外。現物価格とは別系列。",
-      "fetchedAt": "2026-12-10T10:34:05.964986+00:00",
-      "lastAttempt": "2026-12-10T10:34:05.964986+00:00",
+      "fetchedAt": "2026-12-11T11:38:48.107254+00:00",
+      "lastAttempt": "2026-12-11T11:38:48.107254+00:00",
       "status": "ok"
     },
     "gld": {
@@ -78836,10 +78839,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gld/",
       "points": [
-        {
-          "date": "2026-10-21",
-          "value": 1057.62
-        },
         {
           "date": "2026-10-22",
           "value": 1045.64
@@ -78975,11 +78974,15 @@
         {
           "date": "2026-12-09",
           "value": 1034.43
+        },
+        {
+          "date": "2026-12-10",
+          "value": 1034.43
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-10T10:34:05.965617+00:00",
-      "lastAttempt": "2026-12-10T10:34:05.965617+00:00",
+      "fetchedAt": "2026-12-11T11:38:48.107997+00:00",
+      "lastAttempt": "2026-12-11T11:38:48.107997+00:00",
       "status": "ok"
     },
     "gldm": {
@@ -78988,10 +78991,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gldm",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gldm/",
       "points": [
-        {
-          "date": "2026-10-21",
-          "value": 234.18
-        },
         {
           "date": "2026-10-22",
           "value": 234.61
@@ -79127,13 +79126,17 @@
         {
           "date": "2026-12-09",
           "value": 240.12
+        },
+        {
+          "date": "2026-12-10",
+          "value": 240.12
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-10T10:34:05.965993+00:00",
-      "lastAttempt": "2026-12-10T10:34:05.965993+00:00",
+      "fetchedAt": "2026-12-11T11:38:48.108385+00:00",
+      "lastAttempt": "2026-12-11T11:38:48.108385+00:00",
       "status": "ok"
     }
   },
-  "builtAt": "2026-12-10T10:34:09.631312+00:00"
+  "builtAt": "2026-12-11T11:39:38.198607+00:00"
 }
