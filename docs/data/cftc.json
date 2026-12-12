@@ -4,37 +4,8 @@
   "market": "GOLD - COMMODITY EXCHANGE INC.",
   "contractCode": "088691",
   "reportType": "Disaggregated Futures Only",
-  "fetchedAt": "2026-12-11T11:38:47.907632+00:00",
+  "fetchedAt": "2026-12-12T11:54:18.650428+00:00",
   "records": [
-    {
-      "date": "2023-12-12",
-      "openInterest": 469939,
-      "managed": {
-        "long": 149634,
-        "short": 54106,
-        "net": 95528
-      },
-      "producer": {
-        "long": 13420,
-        "short": 58535,
-        "net": -45115
-      },
-      "swap": {
-        "long": 76081,
-        "short": 243774,
-        "net": -167693
-      },
-      "other": {
-        "long": 123902,
-        "short": 31197,
-        "net": 92705
-      },
-      "nonreportable": {
-        "long": 46457,
-        "short": 21882,
-        "net": 24575
-      }
-    },
     {
       "date": "2023-12-19",
       "openInterest": 481203,
@@ -4528,6 +4499,35 @@
         "long": 40457,
         "short": 20105,
         "net": 20352
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "openInterest": 352525,
+      "managed": {
+        "long": 124338,
+        "short": 25487,
+        "net": 98851
+      },
+      "producer": {
+        "long": 12946,
+        "short": 12425,
+        "net": 521
+      },
+      "swap": {
+        "long": 23887,
+        "short": 205671,
+        "net": -181784
+      },
+      "other": {
+        "long": 85720,
+        "short": 24311,
+        "net": 61409
+      },
+      "nonreportable": {
+        "long": 41050,
+        "short": 20047,
+        "net": 21003
       }
     }
   ]
