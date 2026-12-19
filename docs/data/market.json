@@ -1154,7 +1154,7 @@
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
       "fetchedAt": "2026-12-10T10:34:05.966308+00:00",
-      "lastAttempt": "2026-12-18T01:36:26.002947+00:00",
+      "lastAttempt": "2026-12-19T01:27:13.765641+00:00",
       "status": "update-failed",
       "error": "TimeoutError"
     },
@@ -57235,7 +57235,7 @@
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
       "fetchedAt": "2026-12-10T10:34:05.966644+00:00",
-      "lastAttempt": "2026-12-18T01:36:26.003964+00:00",
+      "lastAttempt": "2026-12-19T01:27:13.766142+00:00",
       "status": "update-failed",
       "error": "TimeoutError"
     },
@@ -78228,7 +78228,7 @@
       ],
       "note": "FRB公表値をFREDから取得。休日は欠測。金利変化は％ポイント、指数はDXYとは異なる系列。",
       "fetchedAt": "2026-12-10T10:34:06.247676+00:00",
-      "lastAttempt": "2026-12-18T01:36:26.085828+00:00",
+      "lastAttempt": "2026-12-19T01:27:13.854311+00:00",
       "status": "update-failed",
       "error": "TimeoutError"
     },
@@ -78309,8 +78309,8 @@
         }
       ],
       "note": "SAFEの月末数量（万トロイオンス）をトン換算。日付は対象月を示します。保有変化であり取引約定ではありません。",
-      "fetchedAt": "2026-12-18T01:36:26.711596+00:00",
-      "lastAttempt": "2026-12-18T01:36:26.711596+00:00",
+      "fetchedAt": "2026-12-19T01:27:14.187290+00:00",
+      "lastAttempt": "2026-12-19T01:27:14.187290+00:00",
       "status": "ok"
     },
     "futures": {
@@ -78319,10 +78319,6 @@
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=6mo&interval=1d",
       "sourcePage": "https://finance.yahoo.com/quote/GC=F/history/",
       "points": [
-        {
-          "date": "2026-06-17",
-          "value": 4381.39990234375
-        },
         {
           "date": "2026-06-18",
           "value": 4245.89990234375
@@ -78826,11 +78822,19 @@
         {
           "date": "2026-12-16",
           "value": 3638.800048828125
+        },
+        {
+          "date": "2026-12-17",
+          "value": 3734.60009765625
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3675.10009765625
         }
       ],
       "note": "期近連続の日足終値。限月切替の影響があります。当日足は除外。現物価格とは別系列。",
-      "fetchedAt": "2026-12-18T01:36:26.001009+00:00",
-      "lastAttempt": "2026-12-18T01:36:26.001009+00:00",
+      "fetchedAt": "2026-12-19T01:27:13.764166+00:00",
+      "lastAttempt": "2026-12-19T01:27:13.764166+00:00",
       "status": "ok"
     },
     "gld": {
@@ -78839,10 +78843,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gld/",
       "points": [
-        {
-          "date": "2026-10-28",
-          "value": 1043.36
-        },
         {
           "date": "2026-10-29",
           "value": 1041.08
@@ -78978,11 +78978,15 @@
         {
           "date": "2026-12-16",
           "value": 1028.74
+        },
+        {
+          "date": "2026-12-17",
+          "value": 1024.96
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-18T01:36:26.001847+00:00",
-      "lastAttempt": "2026-12-18T01:36:26.001847+00:00",
+      "fetchedAt": "2026-12-19T01:27:13.764856+00:00",
+      "lastAttempt": "2026-12-19T01:27:13.764856+00:00",
       "status": "ok"
     },
     "gldm": {
@@ -78991,10 +78995,6 @@
       "source": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gldm",
       "sourcePage": "https://www.spdrgoldshares.com/usa/gldm/",
       "points": [
-        {
-          "date": "2026-10-28",
-          "value": 234.85
-        },
         {
           "date": "2026-10-29",
           "value": 235.22
@@ -79130,13 +79130,17 @@
         {
           "date": "2026-12-16",
           "value": 239.75
+        },
+        {
+          "date": "2026-12-17",
+          "value": 239.73
         }
       ],
       "note": "信託が保有する金の数量。発行会社自身の投資判断や、ETF投資家の実名を示すものではありません。",
-      "fetchedAt": "2026-12-18T01:36:26.002441+00:00",
-      "lastAttempt": "2026-12-18T01:36:26.002441+00:00",
+      "fetchedAt": "2026-12-19T01:27:13.765251+00:00",
+      "lastAttempt": "2026-12-19T01:27:13.765251+00:00",
       "status": "ok"
     }
   },
-  "builtAt": "2026-12-18T01:37:16.547563+00:00"
+  "builtAt": "2026-12-19T01:28:04.096058+00:00"
 }
